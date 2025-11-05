@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+        <title>Prezentare</title>
+        <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <h1>Nume: Moldovan</h1>
+        <h3>Prenume: Luca</h3>
+        <h6 class="big-text">Email:lucamoldovan71827@gmail.com<h6>
+
+        <img id="rounded-img" src="wombat.jpg"
+id="rounded-img">
+
+        <p class="big-text">Asteptari legate de educatie: -sa termin facultatea</p>
+
+        <table id="table-cn">
+                <thead>
+                <tr>
+<th>Disciplina</th>
+
+<h1></h1>
+<p>This is a paragraph.</p>
+
+</body>
+</html>
